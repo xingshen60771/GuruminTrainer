@@ -51,7 +51,7 @@ namespace GuruminTrainer
         };
         // 修改后字节
         private readonly byte[] BYTES_SUPERKILL_PATCHED = new byte[] {
-            0x29, 0xC0
+            0x31, 0xC0  // 之前写成29 C0，变成sub eax,eax了，已修正
         };
         // ------------------------------------------
 
